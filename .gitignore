@@ -1,0 +1,29 @@
+# Local .terraform directories
+**/.terraform/*
+
+# Terraform lock file (optional to ignore - many teams commit this instead)
+# .terraform.lock.hcl
+
+# State files - these can contain secrets, never commit them
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable files that may contain secrets
+# (this project ships a sample terraform.tfvars for convenience - if you
+# put real passwords in it, stop tracking it with: git rm --cached terraform.tfvars)
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# OS / editor junk
+.DS_Store
+*.swp
